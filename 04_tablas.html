@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tablas</title>
+    </head>
+    <body>
+        <article id="contenido">
+            <h1>Tablas</h1>
+            <hr>
+            <h2>Tabla clasica</h2>
+            <table border="1">
+                <caption>Ejemplo de titulo</caption>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                        <th>Edad</th>
+                    </tr> <!--row-->
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Eduardo</td>
+                        <td>Perez</td>
+                        <td>25</td>
+                    </tr>
+                     <tr>
+                        <td>Jairo</td>
+                        <td>Sanchez</td>
+                        <td>30</td>
+                    </tr>
+                     <tr>
+                        <td>Maria</td>
+                        <td>Rico</td>
+                        <td>30</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>Tabla con celdas fusionadas:columnas</h2>
+            <table border="2">
+                <caption>Fusionando filas</caption>
+                <thead>
+                    <tr>
+                        <th> Nombre</th>
+                        <th> Apellido </th>
+                        <th>Edad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Rosa</td>
+                        <td rowspan="2">Ramos</td>
+                        <td rowspan="2">20</td>
+                    </tr>
+
+                    <tr>
+                        <td>Margarita</td>
+                        <!-- <td>Ramos</td> -->
+                        <!-- <td>20</td> -->
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+        </article>
+    </body>
+</html>

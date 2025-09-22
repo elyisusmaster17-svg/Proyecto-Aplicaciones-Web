@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Página Personal - Gael Alejandro García Morales</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.5;
+      }
+      iframe { max-width: 100%; }
+      table { border-collapse: collapse; }
+      th, td { padding: 6px 10px; }
+      img { max-width: 100%; height: auto; }
+      .box { background: rgba(255,255,255,0.7); padding: 10px; border-radius: 6px; }
+    </style>
+  </head>
+  <body bgcolor="#C8C9FC" background="https://pbs.twimg.com/media/GzvLBboaYAAyl8P.jpg:large"
+        style="background-image:url('https://pbs.twimg.com/media/GzvLBboaYAAyl8P.jpg:large'); background-size: cover; background-attachment: fixed; background-repeat: no-repeat;">
+
+    <article id="Contenido">
+      <font color="red"><h1><a href="01_texto.html">Texto</a></h1></font>
+      <font color="red"><h1><a href="02_Formularios.html">Formulario</a></h1></font>
+      <font color="red"><h1><a href="03_lista.html">Lista</a></h1></font>
+      <font color="red"><h1><a href="04_tablas.html">Tablas</a></h1></font>
+
+      <hr>
+
+      <!-- Encabezado principal -->
+      <center><h1>Biografía – <u>Gael Alejandro García Morales</u></h1></center>
+
+      <!-- Párrafos y modificadores de texto -->
+      <div class="box">
+        <p>
+          Hola Soy <b>Gael Alejandro</b>, estudiante de <em>LEVN</em> en la
+          <abbr title="Universidad Tecnológica de León">UTL</abbr>. Me gusta <u>dibujar</u>,
+          el diseño y mejorar siempre en lo que me gusta. También disfruto <strong>jugar videojuegos</strong>,
+          escuchar música, aprender sobre <i>diseño y mejorar al dibujar. Asi como me encanta demaciado el cine y ver peliculas de todo tipo menos de romance. Mis artistas favoritos principales son Kanye west,Kendrick Lamar y Hatsune miku que es mas que nada una "herramienta" para hacer musica de todo tipo jeje</i>.
+        </p>
+        
+      </div>
+
+      <hr>
+
+      <!-- Datos del desarrollador (lista de definición) -->
+      <h2>Datos del desarrollador</h2>
+      <dl class="box">
+        <dt>Nombre</dt><dd>Gael Alejandro García Morales</dd>
+        <dt>Materia</dt><dd>Aplicaciones web</dd>
+        <dt>Institución</dt><dd>Universidad Tecnológica de León (UTL)</dd>
+        <dt>Correo</dt><dd><a href="mailto:gael@example.com">elyisusmaster17@gmail.com</a></dd>
+      </dl>
+
+      <hr>
+
+      <!-- Imágenes (gráficos) -->
+      <h2>Imágenes</h2>
+      <p class="box">
+        <img src="https://cdn2.unrealengine.com/fortnite-festival-season-7-hatsune-miku-1900x600-6f5d3e5973af.jpg" alt="Cosas que me gustan jeje">
+        <br>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Sala_de_cine.jpg/1200px-Sala_de_cine.jpg" alt="lugar donde mas me gusta ir">
+      </p>
+
+      <hr>
+
+      <!-- Elemento embebido (YouTube) -->
+      <h2>Elemento embebido (YouTube)</h2>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/r-TV80t2kag?si=kyw4RGN55Vjz7dbf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+      <hr>
+
+      <!-- Listas -->
+      <h2>Listas</h2>
+      <h3>Lista no ordenada</h3>
+      <ul type="disc">
+        <li>Diseño</li>
+        <li>Mejora gradual</li>
+        <li>Bueno pa los juegos de pelea jejeej</li>
+      </ul>
+
+      <h3>Lista ordenada (peliculas favoritas)</h3>
+      <ol type="A">
+        <li>The batman (2022)</li>
+        <li>Superman (2025)</li>
+        <li>shrek 2</li>
+        <h3>Y le puedo seguir jajaj</h3>
+      </ol>
+      <hr>
+
+      <!-- Tabla simple  -->
+      <h2>Tabla</h2>
+      <table border="2">
+        <caption>Conocimiemtos</caption>
+        <thead>
+          <tr>
+            <th>Conocimiento</th><th>Uso</th><th>Nivel</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Artistico</td><td>Artista</td><td>Avanzado</td></tr>
+          <tr><td>Programacion</td><td>Estudio</td><td>Bajo</td></tr>
+          <tr><td>Culinario</td><td>Cocino</td><td>Intermedio</td></tr>
+        </tbody>
+      </table>
+
+      <hr>
+
+      <!-- Links y anclas -->
+      <h2 id="links">Links y anclas</h2>
+      <p>
+        Ir al <a href="#top">inicio</a> | Visitar <a href="https://www.instagram.com/guitarherop3/" target="_blank" rel="noopener">Mi insta uwu</a>
+      </p>
+      <p>
+        Otros archivos de práctica:
+        <a href="01_texto.html">Texto</a> ·
+        <a href="02_formulario.html">Formulario</a> ·
+        <a href="03_lista.html">Listas</a> ·
+        <a href="04_tablas.html">Tablas</a>
+      </p>
+
+      <hr>
+
+      <!-- Pie de página -->
+      <center>
+        <p>&copy; <span id="year"></span> <b>Gael Alejandro García Morales</b> — Hecho con HTML</p>
+      </center>
+    </article>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
